@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thebeautifulsavage.github.io/fire-in-the-blood-album/sitemap.xml
